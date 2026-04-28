@@ -1,0 +1,123 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* BASE */
+html {
+  scroll-behavior: smooth;
+}
+body {
+  @apply bg-white text-zinc-900;
+}
+
+/* TYPOGRAPHY */
+.headline-one,
+.headline-two {
+  @apply max-w-max;
+  background: -webkit-linear-gradient(0deg, #18181b, #71717a);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.headline-one {
+  @apply text-5xl leading-tight font-semibold lg:text-[55px] lg:leading-[1.15];
+}
+.headline-two {
+  @apply text-3xl lg:text-4xl lg:leading-tight font-semibold;
+}
+
+.title-one {
+  @apply text-[22px] font-normal text-zinc-800;
+}
+
+/* UTILITIES */
+.container {
+  @apply px-4 mx-auto lg:px-8 xl:max-w-6xl;
+}
+
+.image-box {
+  @apply bg-zinc-100 overflow-hidden;
+}
+
+.image-cover {
+  @apply w-full h-full object-cover;
+}
+
+.section {
+  @apply pt-20 lg:pt-32;
+}
+
+.revealup {
+  @apply translate-y-20 opacity-0;
+}
+
+/* MENU-BUTTON */
+.menu-button {
+  @apply w-10 h-10 grid place-items-center bg-black/5 rounded-xl 
+  ring-inset ring-1 ring-black/10 backdrop-blur-md 
+  hover:bg-black/10 transition-[transform,background-color] active:scale-95;
+}
+
+/* NAVIGATION */
+.navbar {
+  @apply absolute top-full mt-2 right-0 min-w-40 p-2 
+  bg-white/80 rounded-2xl ring-inset ring-1 ring-black/10 
+  scale-90 isolate blur-sm opacity-0 invisible 
+  transition-[opacity,transform,filter] 
+  md:static md:flex md:items-center md:mt-0 
+  md:opacity-100 md:blur-0 md:visible md:scale-100 
+  backdrop-blur-xl;
+}
+
+.navbar.active {
+  @apply opacity-100 scale-100 blur-0 visible;
+}
+
+.navigation-link {
+  @apply grid items-center h-9 px-4 text-sm font-medium tracking-wide 
+  text-zinc-500 hover:text-zinc-900 transition-colors;
+}
+
+.navigation-link.active {
+  @apply text-black;
+}
+
+.navbar .active-box {
+  @apply absolute bg-zinc-200 rounded-lg -z-10 
+  transition-[top,left] duration-500;
+}
+
+/* BUTTON */
+.button {
+  @apply max-w-max h-9 flex items-center gap-2 px-4 rounded-xl 
+  font-semibold text-base ring-1 ring-black/10 ring-inset 
+  transition-[background-color];
+}
+
+.button-primary {
+  @apply h-11 bg-[#A1EEBD] text-black hover:shadow-lg active:bg-[#4bff8d] transition-all duration-200;
+}
+
+.button-secondary {
+  @apply bg-zinc-100 text-zinc-900 hover:bg-zinc-200 active:bg-zinc-300;
+}
+
+.button-outline {
+  @apply h-11 bg-transparent border border-zinc-300 
+  hover:bg-zinc-100 active:bg-zinc-200;
+}
+
+/* FORM */
+.label {
+  @apply block text-zinc-700 text-sm font-normal mb-2;
+}
+
+.text-field {
+  @apply block outline-none w-full px-3 py-3 text-sm 
+  bg-white rounded-xl ring-1 ring-inset ring-zinc-300 
+  transition-shadow hover:ring-zinc-400 
+  focus:ring-black focus:ring-2;
+}
+
+.text-field::placeholder {
+  @apply text-zinc-400;
+}
