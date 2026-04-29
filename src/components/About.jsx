@@ -4,11 +4,7 @@ import React from "react";
 const aboutItems = [
   {
     label: "PROJECTS DONE",
-    number: 14,
-  },
-  {
-    label: "YEARS OF EXPERIENCE",
-    number: 5,
+    number: 4,
   },
   {
     label: "TECHNOLOGIES MASTERED",
@@ -16,7 +12,7 @@ const aboutItems = [
   },
   {
     label: "CODE COMMITS",
-    number: 79,
+    number: 19,
   },
 ];
 
